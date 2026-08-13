@@ -3,6 +3,6 @@
   "short_name": "週予算",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff"
+  "background_color": "#fffaf7",
+  "theme_color": "#fffaf7"
 }
